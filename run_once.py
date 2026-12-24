@@ -226,19 +226,6 @@ has_current = bool(current.get("lesson"))
         "lessons": lessons,
     }
     
-    return {
-        "class": data.get("CLASSES", {}).get(CLASS_ID, "8 Ж"),
-        "weekday": WEEKDAY_RU[now.weekday()],
-        "date": date_str,
-        "time": hhmm,
-        "sha256": digest[:16],
-        "progress_pct": progress_pct,
-        "current": current,
-        "next": next_lesson or {"lesson": "", "subject": "Конец дня", "room": "—"},
-        "lessons": lessons,
-    }
-
-
 def main() -> None:
     session = make_session()
     prev_hash = ""
