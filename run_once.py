@@ -201,6 +201,31 @@ def build_widget_payload(data: dict, digest: str, now: datetime) -> dict:
             "cancelled": False,
         }
 
+has_current = bool(current.get("lesson"))
+    has_next = bool(next_lesson and next_lesson.get("lesson"))
+
+    if has_current:
+        status_label = "Идёт урок"
+    elif has_next:
+        status_label = "Перемена"
+    elif lessons:
+        status_label = "Уроки окончены"
+    else:
+        status_label = "Занятий нет"
+
+    return {
+        "class": data.get("CLASSES", {}).get(CLASS_ID, "8 Ж"),
+        "weekday": WEEKDAY_RU[now.weekday()],
+        "date": date_str,
+        "time": hhmm,
+        "sha256": digest[:16],
+        "status_label": status_label,
+        "progress_pct": progress_pct,
+        "current": current,
+        "next": next_lesson or {"lesson": "", "subject": "Конец дня", "room": "—"},
+        "lessons": lessons,
+    }
+    
     return {
         "class": data.get("CLASSES", {}).get(CLASS_ID, "8 Ж"),
         "weekday": WEEKDAY_RU[now.weekday()],
