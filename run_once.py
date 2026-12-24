@@ -201,7 +201,7 @@ def build_widget_payload(data: dict, digest: str, now: datetime) -> dict:
             "cancelled": False,
         }
 
-has_current = bool(current.get("lesson"))
+    has_current = bool(current.get("lesson"))
     has_next = bool(next_lesson and next_lesson.get("lesson"))
 
     if has_current:
