@@ -2,29 +2,24 @@
   "class": "8 Ж",
   "weekday": "ПТ",
   "date": "25.12.2026",
-  "time": "06:11",
-  "sha256": "3a0f14e579d7dfa2",
-  "status_label": "Перемена",
-  "progress_pct": 0,
+  "time": "13:44",
+  "sha256": "86db7081566a1d88",
+  "status_label": "Идёт урок",
+  "progress_pct": 85,
   "current": {
-    "lesson": "",
-    "start": "",
-    "end": "",
-    "subject": "Перемена",
-    "room": "—",
-    "teacher": "",
+    "lesson": "6",
+    "start": "13:10",
+    "end": "13:50",
+    "subject": "Физика",
+    "room": "212 А",
+    "teacher": "Трубицына А.Ю.",
     "changed": false,
     "cancelled": false
   },
   "next": {
-    "lesson": "1",
-    "start": "8:30",
-    "end": "9:10",
-    "subject": "Математика",
-    "room": "308 Д",
-    "teacher": "Таранова Н.В.",
-    "changed": true,
-    "cancelled": false
+    "lesson": "",
+    "subject": "Конец дня",
+    "room": "—"
   },
   "lessons": [
     {
