@@ -1,10 +1,10 @@
 {
   "class": "8 Ж",
-  "weekday": "ПТ",
-  "date": "25.12.2026",
-  "time": "20:25",
+  "weekday": "СБ",
+  "date": "26.12.2026",
+  "time": "01:08",
   "sha256": "3f411626003eb4ad",
-  "status_label": "Уроки окончены",
+  "status_label": "Перемена",
   "progress_pct": 0,
   "current": {
     "lesson": "",
@@ -17,80 +17,25 @@
     "cancelled": false
   },
   "next": {
-    "lesson": "",
-    "subject": "Конец дня",
-    "room": "—"
+    "lesson": "3",
+    "start": "10:30",
+    "end": "11:10",
+    "subject": "Доп. математика",
+    "room": "—",
+    "teacher": "Таранова Н.В.",
+    "changed": false,
+    "cancelled": false
   },
   "lessons": [
-    {
-      "lesson": "1",
-      "start": "8:30",
-      "end": "9:10",
-      "subject": "Математика",
-      "room": "308 Д",
-      "teacher": "Таранова Н.В.",
-      "changed": true,
-      "cancelled": false
-    },
-    {
-      "lesson": "2",
-      "start": "9:30",
-      "end": "10:10",
-      "subject": "Английский (Группа 1, Группа 2)",
-      "room": "105 Д, 122 Д",
-      "teacher": "Сошникова Е.В., Проскрянова С.А.",
-      "changed": false,
-      "cancelled": false
-    },
     {
       "lesson": "3",
       "start": "10:30",
       "end": "11:10",
-      "subject": "Математика",
-      "room": "308 Д",
+      "subject": "Доп. математика",
+      "room": "—",
       "teacher": "Таранова Н.В.",
       "changed": false,
       "cancelled": false
-    },
-    {
-      "lesson": "4",
-      "start": "11:25",
-      "end": "12:05",
-      "subject": "Физкультура",
-      "room": "С/З синий",
-      "teacher": "Гурина В.В.",
-      "changed": false,
-      "cancelled": false
-    },
-    {
-      "lesson": "5",
-      "start": "12:20",
-      "end": "13:00",
-      "subject": "География",
-      "room": "201 Д",
-      "teacher": "Ломака С.И.",
-      "changed": true,
-      "cancelled": false
-    },
-    {
-      "lesson": "6",
-      "start": "13:10",
-      "end": "13:50",
-      "subject": "Физика",
-      "room": "212 А",
-      "teacher": "Трубицына А.Ю.",
-      "changed": false,
-      "cancelled": false
-    },
-    {
-      "lesson": "7",
-      "start": "14:00",
-      "end": "14:40",
-      "subject": "Отмена",
-      "room": "—",
-      "teacher": "",
-      "changed": true,
-      "cancelled": true
     }
   ]
 }
