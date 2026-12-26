@@ -1,10 +1,10 @@
 {
   "class": "8 Ж",
-  "weekday": "СБ",
-  "date": "26.12.2026",
-  "time": "22:44",
+  "weekday": "ВС",
+  "date": "27.12.2026",
+  "time": "02:08",
   "sha256": "3f411626003eb4ad",
-  "status_label": "Уроки окончены",
+  "status_label": "Перемена",
   "progress_pct": 0,
   "current": {
     "lesson": "",
@@ -17,9 +17,14 @@
     "cancelled": false
   },
   "next": {
-    "lesson": "",
-    "subject": "Конец дня",
-    "room": "—"
+    "lesson": "3",
+    "start": "10:30",
+    "end": "11:10",
+    "subject": "Доп. математика",
+    "room": "—",
+    "teacher": "Таранова Н.В.",
+    "changed": false,
+    "cancelled": false
   },
   "lessons": [
     {
