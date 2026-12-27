@@ -1,10 +1,10 @@
 {
   "class": "8 Ж",
-  "weekday": "ВС",
-  "date": "27.12.2026",
-  "time": "19:36",
+  "weekday": "ПН",
+  "date": "28.12.2026",
+  "time": "00:06",
   "sha256": "3f411626003eb4ad",
-  "status_label": "Уроки окончены",
+  "status_label": "Перемена",
   "progress_pct": 0,
   "current": {
     "lesson": "",
@@ -17,19 +17,84 @@
     "cancelled": false
   },
   "next": {
-    "lesson": "",
-    "subject": "Конец дня",
-    "room": "—"
+    "lesson": "1",
+    "start": "8:30",
+    "end": "9:10",
+    "subject": "Разговор о важном",
+    "room": "102 В",
+    "teacher": "Хромова О.С.",
+    "changed": false,
+    "cancelled": false
   },
   "lessons": [
+    {
+      "lesson": "1",
+      "start": "8:30",
+      "end": "9:10",
+      "subject": "Разговор о важном",
+      "room": "102 В",
+      "teacher": "Хромова О.С.",
+      "changed": false,
+      "cancelled": false
+    },
+    {
+      "lesson": "2",
+      "start": "9:30",
+      "end": "10:10",
+      "subject": "Испанский, Китайский",
+      "room": "107 Д, 108 Д",
+      "teacher": "Боровик Л.И., Нагорнова М.К.",
+      "changed": true,
+      "cancelled": false
+    },
     {
       "lesson": "3",
       "start": "10:30",
       "end": "11:10",
-      "subject": "Доп. математика",
-      "room": "—",
-      "teacher": "Таранова Н.В.",
+      "subject": "История",
+      "room": "305 Е",
+      "teacher": "Серебрякова Е.А.",
       "changed": false,
+      "cancelled": false
+    },
+    {
+      "lesson": "4",
+      "start": "11:25",
+      "end": "12:05",
+      "subject": "ОБиЗР",
+      "room": "306 Е",
+      "teacher": "Селиверстов И.А.",
+      "changed": false,
+      "cancelled": false
+    },
+    {
+      "lesson": "5",
+      "start": "12:20",
+      "end": "13:00",
+      "subject": "Русский язык",
+      "room": "302 Д",
+      "teacher": "Руднева И.Е.",
+      "changed": false,
+      "cancelled": false
+    },
+    {
+      "lesson": "6",
+      "start": "13:10",
+      "end": "13:50",
+      "subject": "Математика (Испанский, Китайский)",
+      "room": "308 Д",
+      "teacher": "Таранова Н.В.",
+      "changed": true,
+      "cancelled": false
+    },
+    {
+      "lesson": "7",
+      "start": "14:00",
+      "end": "14:40",
+      "subject": "Физика",
+      "room": "212 А",
+      "teacher": "Трубицына А.Ю.",
+      "changed": true,
       "cancelled": false
     }
   ]
