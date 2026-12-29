@@ -2,9 +2,9 @@
   "class": "8 Ж",
   "weekday": "ВТ",
   "date": "29.12.2026",
-  "time": "05:35",
-  "sha256": "8a93e132f538a798",
-  "status_label": "Перемена",
+  "time": "13:05",
+  "sha256": "82ec8aef1d74098f",
+  "status_label": "Занятий нет",
   "progress_pct": 0,
   "current": {
     "lesson": "",
@@ -17,55 +17,9 @@
     "cancelled": false
   },
   "next": {
-    "lesson": "2",
-    "start": "9:30",
-    "end": "10:10",
-    "subject": "Английский (Группа 1, Группа 2)",
-    "room": "105 Д, 108 Д",
-    "teacher": "Сошникова Е.В., Проскрянова С.А.",
-    "changed": true,
-    "cancelled": false
+    "lesson": "",
+    "subject": "Конец дня",
+    "room": "—"
   },
-  "lessons": [
-    {
-      "lesson": "2",
-      "start": "9:30",
-      "end": "10:10",
-      "subject": "Английский (Группа 1, Группа 2)",
-      "room": "105 Д, 108 Д",
-      "teacher": "Сошникова Е.В., Проскрянова С.А.",
-      "changed": true,
-      "cancelled": false
-    },
-    {
-      "lesson": "5",
-      "start": "12:20",
-      "end": "13:00",
-      "subject": "Отмена",
-      "room": "—",
-      "teacher": "",
-      "changed": true,
-      "cancelled": true
-    },
-    {
-      "lesson": "6",
-      "start": "13:10",
-      "end": "13:50",
-      "subject": "Отмена",
-      "room": "—",
-      "teacher": "",
-      "changed": true,
-      "cancelled": true
-    },
-    {
-      "lesson": "7",
-      "start": "14:00",
-      "end": "14:40",
-      "subject": "Отмена",
-      "room": "—",
-      "teacher": "",
-      "changed": true,
-      "cancelled": true
-    }
-  ]
+  "lessons": []
 }
